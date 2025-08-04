@@ -12,6 +12,7 @@ from langchain_core.output_parsers import PydanticOutputParser
 from langchain.memory import ConversationBufferMemory
 
 # Initial setup
+# Include an environment variable called ANTHROPIC_API_KEY with the API key
 load_dotenv()
 os.makedirs("temp", exist_ok=True)
 
